@@ -26,6 +26,10 @@ OU
 
 npm start
 
+OU
+
+node server.js
+
 ---
 
 # ENDPOINTS
